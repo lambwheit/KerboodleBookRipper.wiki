@@ -54,4 +54,4 @@ This shows the completion of the PDF save operation.
 # Other formats
 There are other formats available which either are the new style page-#HASH#.jpg or non foldered older URLs which have an almost completely different name for each image.
 
-[For these use the Data.js extraction technique.]()
+[For these use the Data.js extraction technique.](https://github.com/lambwheit/KerboodleBookRipper/wiki/Using-Data.js-for-finding-download-URLs)
